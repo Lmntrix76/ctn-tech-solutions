@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTN Tech Solutions</title>
+
+    <!-- External Styles & Fonts -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Meta Tags -->
+    <meta name="description" content="CTN Tech Solutions offers top-notch IT services to help businesses thrive.">
+    <meta name="keywords" content="IT services, business solutions, web development, software development">
+    <meta name="author" content="Christopher Thami Jnr Ntloko">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <button id="darkModeToggle">🌙 Dark Mode</button>
+        <div class="logo"><h1>CTN Tech Solutions</h1></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Welcome to CTN Tech Solutions</h2>
+            <p class="typed-text">Your gateway to innovative tech solutions</p>
+            <a href="#contact" class="cta-btn">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>We provide cutting-edge tech solutions to businesses of all sizes.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services" data-aos="fade-up">
+        <h2>Our Services</h2>
+        <div class="service-list">
+            <div class="service-item" data-aos="fade-up"><h3>Web Development</h3><p>Responsive, user-friendly websites.</p></div>
+            <div class="service-item" data-aos="fade-up"><h3>App Development</h3><p>iOS and Android mobile apps.</p></div>
+            <div class="service-item" data-aos="fade-up"><h3>Cloud Solutions</h3><p>Seamless, scalable cloud services.</p></div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <h2>Our Portfolio</h2>
+        <div class="portfolio-grid">
+            <img src="project1.jpg" alt="Project 1 - Website Development" class="portfolio-item">
+            <div class="portfolio-item">Project 2</div>
+            <div class="portfolio-item">Project 3</div>
+        </div>
+    </section>
+
+    <!-- Testimonials Carousel -->
+    <section id="testimonials" class="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <p>"CTN Tech Solutions transformed our online presence."</p><footer>- John Doe, CEO</footer>
+                </div>
+                <div class="carousel-item">
+                    <p>"The website design exceeded our expectations."</p><footer>- Jane Smith, Marketing Director</footer>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section id="pricing">
+        <h2>Choose Your Plan</h2>
+        <div class="pricing-options">
+            <div class="plan"><h3>Basic</h3><p>$29/month</p></div>
+            <div class="plan"><h3>Pro</h3><p>$49/month</p></div>
+            <div class="plan"><h3>Premium</h3><p>$99/month</p></div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="newsletter">
+        <form id="newsletter">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm" method="POST" onsubmit="return validateForm()">
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="cta-btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <p>Your message has been sent successfully!</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 CTN Tech Solutions. All Rights Reserved.</p>
+        <p>Contact us at: <a href="mailto:CtnTechSolutions@gmail.com">CtnTechSolutions@gmail.com</a></p>
+        <div class="social-links">
+            <a href="#" class="social-icon"><i class="fa fa-facebook"></i></a>
+            <a href="#" class="social-icon"><i class="fa fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fa fa-linkedin"></i></a>
+            <a href="#" class="social-icon"><i class="fa fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <!-- Tawk.to Chat -->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/67ee6bc7594633190af404ef/1intla1s3';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        // Typing effect
+        new Typed('.typed-text', {
+            strings: ['Your gateway to innovative tech solutions', 'We build modern websites, apps, and more.'],
+            typeSpeed: 50,
+            backSpeed: 50,
+            backDelay: 2000,
+            loop: true
+        });
+
+        // AOS animation
+        AOS.init();
+
+        // Modal logic
+        const modal = document.getElementById('modal');
+        const closeBtn = document.querySelector('.close-btn');
+        const form = document.getElementById('contactForm');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (validateForm()) {
+                modal.style.display = "block";
+                form.reset(); // clear form after submission
+            }
+        });
+
+        closeBtn.onclick = () => modal.style.display = "none";
+        window.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; };
+
+        // Form validation
+        function validateForm() {
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+
+            if (!name || !email || !message) {
+                alert("Please fill in all fields.");
+                return false;
+            }
+            return true;
+        }
+    </script>
+
+   <button id="scrollToTopBtn" title="Back to Top">↑</button>
+
+   <div id="progressBar"></div>
+
+   <section id="clients" class="clients">
+    <h2>Trusted By</h2>
+    <div class="logo-slider">
+      <img src="client1.png" alt="Client 1" />
+      <img src="client2.png" alt="Client 2" />
+      <img src="client3.png" alt="Client 3" />
+    </div>
+  </section>
+
+  <p>© <span id="year"></span> CTN Tech Solutions. All Rights Reserved.</p>
+
+  <body>
+    <div class="overlay">
+        <!-- All your sections here -->
+    </div>
+</body>
+
+
+
+
+</body>
+</html>
+
